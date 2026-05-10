@@ -23,9 +23,9 @@
     <p>Allowed letters:</p>
     <p><code>A B D E F G I K L M N O P R S T U V X Y Z</code></p>
     <p><strong>Pronunciation notes:</strong> 
-    <code>X</code> is a harsh, guttural H sound; 
-    <code>R</code> is the French guttural R; 
-    <code>K</code> is a sharp clicking sound.</p>
+    <code>X</code> is a harsh guttural H sound; 
+    <code>R</code> is a French uvular R; 
+    <code>K</code> is a sharp click sound.</p>
 </section>
 
 <section>
@@ -33,7 +33,7 @@
     <ul>
         <li>Near → <code>nu-</code></li>
         <li>Far → <code>fu-</code></li>
-        <li>Plural → <code>pls-</code> (after distance prefix if both apply)</li>
+        <li>Plural → <code>pls-</code> (follows distance prefix if both apply)</li>
     </ul>
 </section>
 
@@ -59,17 +59,42 @@
 </section>
 
 <section>
-    <h2>Tenses</h2>
+    <h2>Tense System</h2>
+    <p>Present is the default state at sentence start. The marker <code>prx</code> is only used to explicitly return to present state.</p>
+
     <ul>
-        <li>Present: default, or <code>prx</code> to explicitly switch</li>
-        <li>Past: <code>pux</code>, optionally <code>nu-pux</code> (recent), <code>fu-pux</code> (long ago)</li>
-        <li>Future: <code>fut</code>, optionally <code>nu-fut</code> (soon), <code>fu-fut</code> (far future)</li>
+        <li>Present → default (or <code>prx</code> to reset)</li>
+        <li>Past → <code>pux</code></li>
+        <li>Future → <code>fut</code></li>
+        <li>Recent / Near Past → <code>nx-pux</code></li>
+        <li>Distant Past → <code>fx-pux</code></li>
+        <li>Near Future → <code>nx-fut</code></li>
+        <li>Distant Future → <code>fx-fut</code></li>
     </ul>
 </section>
 
 <section>
+    <h2>Aspect System</h2>
+    <p>Aspect is a left-to-right state and persists until replaced.</p>
+
+    <ul>
+        <li>Continuous → <code>rx-*</code></li>
+        <li>Completed → <code>fnx-*</code></li>
+        <li>Habitual → <code>hbx-*</code></li>
+        <li>Hypothetical → <code>hpx-*</code></li>
+    </ul>
+
+    <p>Examples: <code>rx-prx</code>, <code>fnx-pux</code>, <code>hbx-fut</code></p>
+</section>
+
+<section>
     <h2>Questions</h2>
-    <p>Use <code>kex</code> at the start. Tense markers go immediately after <code>kex</code> for past/future questions.</p>
+    <p>Use <code>kex</code> at the start. Any state marker (tense or aspect) may follow immediately after <code>kex</code>.</p>
+</section>
+
+<section>
+    <h2>System Rule</h2>
+    <p>All grammar is left-to-right state based. States persist until replaced. No nesting or hidden scope exists.</p>
 </section>
 
 </body>
